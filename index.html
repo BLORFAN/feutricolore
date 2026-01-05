@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Feu tricolore de modélisme – STI2D</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    color:#005a9c;
+    text-align:center;
+}
+
+h2{
+    color:#003f73;
+}
+
+.page{
+    margin:30px auto;
+    max-width:900px;
+    background:white;
+    padding:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+img{
+    width:100%;
+    border:1px solid #ccc;
+    margin-bottom:20px;
+}
+
+.question{
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.reponse{
+    display:none;
+    background:#eef6ff;
+    padding:10px;
+    border-left:4px solid #2b78e4;
+    margin-top:5px;
+}
+
+.btn{
+    margin-top:6px;
+    padding:6px 12px;
+    background:#2b78e4;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:4px;
+    font-size:0.9em;
+}
+
+.btn:hover{
+    background:#1e5bb8;
+}
+</style>
+
+<script>
+function toggleReponse(id){
+    const r = document.getElementById(id);
+    r.style.display = (r.style.display === "none") ? "block" : "none";
+}
+</script>
+</head>
+
+<body>
+
+<h1>Feu tricolore de modélisme – Activité STI2D</h1>
+
+<!-- PAGE 105 -->
+<div class="page">
+<img src="images/page105.png">
+
+<h2>1. Feu tricolore</h2>
+
+<div class="question">Quels sont les éléments constituant le feu tricolore ?</div>
+<button class="btn" onclick="toggleReponse('r1')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r1">
+<ul>
+<li>Trois voyants lumineux : rouge, orange et vert</li>
+<li>Un commutateur</li>
+<li>Une carte Arduino Uno</li>
+</ul>
+</div>
+
+<div class="question">Quel est le rôle du microcontrôleur ?</div>
+<button class="btn" onclick="toggleReponse('r2')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r2">
+Il traite les informations et commande l’allumage des LED selon le programme.
+</div>
+
+<h2>2. Chaîne d’information</h2>
+
+<div class="question">Compléter la chaîne d’information du feu tricolore.</div>
+<button class="btn" onclick="toggleReponse('r3')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r3">
+<ul>
+<li><strong>Acquérir :</strong> commutateur</li>
+<li><strong>Traiter :</strong> Arduino Uno</li>
+<li><strong>Communiquer :</strong> LED</li>
+</ul>
+</div>
+</div>
+
+<!-- PAGE 106 -->
+<div class="page">
+<img src="images/page106.png">
+
+<h2>4. LED</h2>
+
+<div class="question">Qu’est-ce qu’une LED ?</div>
+<button class="btn" onclick="toggleReponse('r4')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r4">
+Une LED est un composant qui émet de la lumière lorsqu’un courant la traverse.
+</div>
+
+<div class="question">Pourquoi utiliser une résistance avec une LED ?</div>
+<button class="btn" onclick="toggleReponse('r5')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r5">
+La résistance limite le courant et protège la LED.
+</div>
+
+<div class="question">Décrire le comportement du montage LED simple.</div>
+<button class="btn" onclick="toggleReponse('r6')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r6">
+La LED s’allume 1 s puis s’éteint 1 s en boucle.
+</div>
+</div>
+
+<!-- PAGE 107 -->
+<div class="page">
+<img src="images/page107.png">
+
+<h2>5. Commutateur</h2>
+
+<div class="question">Qu’est-ce qu’un commutateur ?</div>
+<button class="btn" onclick="toggleReponse('r7')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r7">
+Un composant d’interface permettant de fournir une information binaire.
+</div>
+
+<div class="question">Décrire son rôle dans le feu tricolore.</div>
+<button class="btn" onclick="toggleReponse('r8')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r8">
+Il permet de changer le mode de fonctionnement.
+</div>
+</div>
+
+<!-- PAGE 108 -->
+<div class="page">
+<img src="images/page108.png">
+
+<h2>6. Simulation du feu tricolore</h2>
+
+<div class="question">Fonctionnement en mode normal ?</div>
+<button class="btn" onclick="toggleReponse('r9')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r9">
+Vert 1,5 s → Orange 0,5 s → Rouge 2 s
+</div>
+
+<div class="question">Fonctionnement en mode clignotant ?</div>
+<button class="btn" onclick="toggleReponse('r10')">Afficher / Masquer la réponse</button>
+<div class="reponse" id="r10">
+Feu orange clignotant : 0,5 s ON / 0,5 s OFF
+</div>
+</div>
+
+</body>
+</html>
